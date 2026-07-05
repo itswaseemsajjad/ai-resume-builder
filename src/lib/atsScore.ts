@@ -1,3 +1,13 @@
+/**
+ * ATS (Applicant Tracking System) scoring utilities.
+ *
+ * Recruiters increasingly rely on automated resume parsers, so a resume that
+ * scores well against common ATS heuristics is more likely to reach a human.
+ * `calculateATSScore` runs a resume through a set of weighted checks (contact
+ * info completeness, a written summary, quantified experience, and a healthy
+ * number of listed skills) and returns a normalized 0–100 percentage plus a
+ * per-check breakdown so the UI can show the user exactly what to improve.
+ */
 interface ResumeData {
   summary?: string
   experience?: Array<{ description?: string }>
